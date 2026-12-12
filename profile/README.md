@@ -8,7 +8,7 @@ We love old technology, and we especially don't love big corps forcing privacy-h
 
 | Project | What it is | Try it |
 | --- | --- | --- |
-| **[SparkOS](https://github.com/OpenFiddles/WebOS)** | A literal OS in your browser — desktop, window manager, apps, and a Linux guest | [Live demo](https://web-os-iota.vercel.app) |
+| **[SparkOS](https://github.com/OpenFiddles/WebOS)** | A literal OS in your browser — desktop, window manager, apps, and a Linux guest | [Live demo](https://sparkos-xistu.vercel.app) |
 | **[FlairOS](https://github.com/OpenFiddles/FlairOS)** | A from-scratch hobby operating system with its own bootloader, kernel, filesystem, and desktop | [LiveCD](https://openfiddles.github.io/FlairOS/) |
 | **[FlairiumOS](https://github.com/OpenFiddles/FlairiumOS)** | "Ember" — a small Linux system built from Alpine with KDE Plasma 6 and our own package manager, aircake | — |
 | **[Qumi](https://github.com/OpenFiddles/Qumi)** | Local AI on old hardware — yes, even a 32-bit PC | — |
